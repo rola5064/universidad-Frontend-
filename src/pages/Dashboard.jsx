@@ -11,20 +11,20 @@ import { projectInfo, charts } from "../data/projectData";
 
 const stats = [
   {
-    label: "Gráficos requeridos",
-    value: "10",
+    label: "Gráficos disponibles",
+    value: charts.length,
     icon: ChartNoAxesCombined,
     color: "blue",
   },
   {
-    label: "Registros del dataset",
-    value: "—",
+    label: "Registros analizados",
+    value: "8,065",
     icon: Database,
     color: "green",
   },
   {
-    label: "Modelo de IA",
-    value: "Pendiente",
+    label: "Variables del dataset",
+    value: "24",
     icon: BrainCircuit,
     color: "purple",
   },
@@ -78,7 +78,7 @@ export default function Dashboard({ onNavigate }) {
           className="outline-button"
           onClick={() => onNavigate("analytics")}
         >
-          Ver los 10 gráficos
+          Ver todos los gráficos
         </button>
       </section>
 
